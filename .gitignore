@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Dataset files (too large for git)
+WELFake_Dataset.csv
+comprehensive_dataset.csv
+sample_news_data.csv
+quality_fake_news_dataset.csv
+Fake.csv
+True.csv
+
+# Model files (optional - can be regenerated)
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+check_*.py
+test_*.py
+download_dataset.py
+create_*.py
+verify_model.py
